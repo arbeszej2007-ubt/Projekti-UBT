@@ -1,0 +1,141 @@
+.footer {
+  margin-top: 96px;
+  background: var(--surface);
+}
+
+.footer-newsletter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 80px var(--pad-x);
+  background: var(--dark);
+  color: #f3eee6;
+  text-align: center;
+}
+
+.footer-newsletter h2 {
+  margin-bottom: 10px;
+}
+
+.footer-newsletter p {
+  color: #b9b2a5;
+  margin-bottom: 28px;
+}
+
+.footer-newsletter form {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  max-width: 480px;
+}
+
+.footer-newsletter label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.footer-newsletter input {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 14px 22px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 999px;
+  background: transparent;
+  color: #f3eee6;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+}
+
+.footer-newsletter input::placeholder {
+  color: #8f887b;
+}
+
+.footer-newsletter input:focus {
+  outline: none;
+  border-color: #f3eee6;
+}
+
+.footer-newsletter button {
+  border-radius: 999px;
+  background: #f3eee6;
+  border-color: #f3eee6;
+  color: var(--dark);
+  padding: 14px 26px;
+}
+
+.footer-newsletter button:hover {
+  background: var(--wood);
+  border-color: var(--wood);
+  color: #fff;
+}
+
+.footer-kolonat {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 64px var(--pad-x) 48px;
+}
+
+.footer-kolonat section {
+  flex: 1 1 160px;
+}
+
+.footer-kolonat section:first-child {
+  flex: 2 1 260px;
+  max-width: 340px;
+}
+
+.footer-kolonat section:first-child h3 {
+  font-family: var(--serif);
+  font-size: 1.3rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.footer-kolonat h3 {
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+.footer-kolonat p,
+.footer-kolonat address,
+.footer-kolonat li {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.footer-kolonat ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-kolonat li {
+  margin-bottom: 8px;
+}
+
+.footer-kolonat a:hover {
+  color: var(--wood);
+}
+
+.copyright {
+  margin: 0;
+  padding: 24px var(--pad-x);
+  border-top: 1px solid var(--line);
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
